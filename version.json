@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "3.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-3.1/Pulsar.exe",
-    "sha256": "19d8b225aa669195fad18bc4244b49f4b1c8ecfa160676ac151261dea7701b79",
-    "notes": "• เพิ่มปุ่ม Clean ที่การ์ด Memory บนหน้า Dashboard กดล้าง RAM ที่ค้างอยู่ได้ทันที ไม่ต้องรอระบบล้างอัตโนมัติ",
+    "version": "3.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-3.2/Pulsar.exe",
+    "sha256": "0ae68b9df2f21065534fbea5e29a271b615127abe688f5702703a199ede675a5",
+    "notes": "• หน้า Guide เพิ่มกล่อง \"ค่าขาวทั้งหมด ไม่ใช่โปรแกรมโกง\" อธิบายว่าโปรแกรมปรับแค่การตั้งค่า Windows ไม่แตะตัวเกม และไม่มีมาโคร",
     "history": [
+      {
+        "version": "3.2",
+        "date": "2026-12-13",
+        "notes": "• หน้า Guide เพิ่มกล่อง \"ค่าขาวทั้งหมด ไม่ใช่โปรแกรมโกง\" อธิบายว่าโปรแกรมปรับแค่การตั้งค่า Windows ไม่แตะตัวเกม และไม่มีมาโคร"
+      },
       {
         "version": "3.1",
         "date": "2026-12-13",
@@ -28,11 +33,16 @@
     ]
   },
   "cestlavie": {
-    "version": "2.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-2.1/Cestlavie.exe",
-    "sha256": "b81e3c188c0ccf218f49c91d5da6e9699115bcf6211ea11802aa1ca50def37fe",
-    "notes": "• เพิ่มปุ่ม Clean ที่การ์ด Memory บนหน้า Dashboard กดล้าง RAM ที่ค้างอยู่ได้ทันที ไม่ต้องรอระบบล้างอัตโนมัติ",
+    "version": "2.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-2.2/Cestlavie.exe",
+    "sha256": "48ea2893fefb856d722ff69642d086b5c852ec8e8edc1195037eb3540f96ed1f",
+    "notes": "• หน้า Guide เพิ่มกล่อง \"ค่าขาวทั้งหมด ไม่ใช่โปรแกรมโกง\" อธิบายว่าโปรแกรมปรับแค่การตั้งค่า Windows ไม่แตะตัวเกม และไม่มีมาโคร",
     "history": [
+      {
+        "version": "2.2",
+        "date": "2026-12-13",
+        "notes": "• หน้า Guide เพิ่มกล่อง \"ค่าขาวทั้งหมด ไม่ใช่โปรแกรมโกง\" อธิบายว่าโปรแกรมปรับแค่การตั้งค่า Windows ไม่แตะตัวเกม และไม่มีมาโคร"
+      },
       {
         "version": "2.1",
         "date": "2026-12-13",
