@@ -1,14 +1,14 @@
 {
   "pulsar": {
-    "version": "2.3.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-2.3.1/Pulsar.exe",
-    "sha256": "8c0e2533ab806d7812702681e9f8b7e9db3e6ee4a36358e02d8956c55ac67772",
-    "notes": "• เวอร์ชันทดสอบระบบอัปเดต (ข้างในเหมือน 2.3.0)"
+    "version": "2.4.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-2.4.0/Pulsar.exe",
+    "sha256": "cbab7fac94cf719717d771a1adeac016e776b198efa103552ef81e16ed8d7fae",
+    "notes": "• เพิ่มหน้า Guide (ปุ่มรูปหนังสือในแถบเมนู) อธิบายว่าโปรแกรมปรับอะไรและช่วยอะไรบ้าง เริ่มใช้ยังไง และสิ่งที่โปรแกรมช่วยไม่ได้"
   },
   "cestlavie": {
-    "version": "1.1.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-1.1.0/Cestlavie.exe",
-    "sha256": "5838f911b813e9eb4a78875871629bcc4e87ca70a90ded9528e18dfbbf87d55e",
-    "notes": "• เพิ่ม Network Adapter Tweaker ปรับค่าการ์ดแลนได้ทุกตัวเลือก (หน้า Network · FiveM หรือ Toolkit)\n• เพิ่มระบบอัปเดตอัตโนมัติ"
+    "version": "1.2.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-1.2.0/Cestlavie.exe",
+    "sha256": "4a5ef0546c267ea47958793f853e141967651d5bf5d584f29f570e3a3cbe8911",
+    "notes": "• เพิ่มหน้า Guide (ปุ่มรูปหนังสือในแถบเมนู) อธิบายว่าโปรแกรมปรับอะไรและช่วยอะไรบ้าง เริ่มใช้ยังไง และสิ่งที่โปรแกรมช่วยไม่ได้"
   }
 }
