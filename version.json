@@ -1,9 +1,9 @@
 {
   "pulsar": {
-    "version": "2.3.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-2.3.0/Pulsar.exe",
-    "sha256": "0db2b959abd8e36b514da966146a8e474cccef9d8b3aa9e97d9e1cc27bfe434d",
-    "notes": "• เพิ่ม Network Adapter Tweaker ปรับค่าการ์ดแลนได้ทุกตัวเลือก (หน้า Network · FiveM หรือ Toolkit)\n• เพิ่มระบบอัปเดตอัตโนมัติ"
+    "version": "2.3.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-2.3.1/Pulsar.exe",
+    "sha256": "8c0e2533ab806d7812702681e9f8b7e9db3e6ee4a36358e02d8956c55ac67772",
+    "notes": "• เวอร์ชันทดสอบระบบอัปเดต (ข้างในเหมือน 2.3.0)"
   },
   "cestlavie": {
     "version": "1.1.0",
