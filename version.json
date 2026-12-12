@@ -1,14 +1,14 @@
 {
   "pulsar": {
-    "version": "2.4.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-2.4.0/Pulsar.exe",
-    "sha256": "cbab7fac94cf719717d771a1adeac016e776b198efa103552ef81e16ed8d7fae",
-    "notes": "• เพิ่มหน้า Guide (ปุ่มรูปหนังสือในแถบเมนู) อธิบายว่าโปรแกรมปรับอะไรและช่วยอะไรบ้าง เริ่มใช้ยังไง และสิ่งที่โปรแกรมช่วยไม่ได้"
+    "version": "2.4.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-2.4.1/Pulsar.exe",
+    "sha256": "8075fc406293047eaf63d352c90272df36c095e2571c29fd7fee8b5fd43dc909",
+    "notes": "• แก้ระบบอัปเดตให้เจอเวอร์ชันใหม่เร็วขึ้น (ไม่ติดแคชของ GitHub)\n• ถ้าเปิดโปรแกรมค้างไว้ จะเช็คอัปเดตซ้ำเองทุก 20 นาที"
   },
   "cestlavie": {
-    "version": "1.2.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-1.2.0/Cestlavie.exe",
-    "sha256": "4a5ef0546c267ea47958793f853e141967651d5bf5d584f29f570e3a3cbe8911",
-    "notes": "• เพิ่มหน้า Guide (ปุ่มรูปหนังสือในแถบเมนู) อธิบายว่าโปรแกรมปรับอะไรและช่วยอะไรบ้าง เริ่มใช้ยังไง และสิ่งที่โปรแกรมช่วยไม่ได้"
+    "version": "1.2.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-1.2.1/Cestlavie.exe",
+    "sha256": "42a468a1daf4635668040e99d2ceaf7a2da1078fa7d4e9a2d4b69f09c2a431bb",
+    "notes": "• แก้ระบบอัปเดตให้เจอเวอร์ชันใหม่เร็วขึ้น (ไม่ติดแคชของ GitHub)\n• ถ้าเปิดโปรแกรมค้างไว้ จะเช็คอัปเดตซ้ำเองทุก 20 นาที"
   }
 }
