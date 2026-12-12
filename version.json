@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "3.4",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-3.4/Pulsar.exe",
-    "sha256": "a1b2639b782f77674c830bcb79598a53bfc5a3913b81aa1433c1865f9a7fd815",
-    "notes": "• หน้า Guide แก้ป้าย \"กดแล้วตอบไวขึ้น\" เป็น \"กดแล้วตอบสนองไวขึ้น\"",
+    "version": "4.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-4.0/Pulsar.exe",
+    "sha256": "c45ca49a98bb7b607bfa648e24de1b28ad27bd5a4db48ec6ae4b40dc8086f518",
+    "notes": "• รื้อหน้าตา UI ใหม่ทั้งหมด ให้โล่ง สะอาด ดูง่ายขึ้น เอาลายพื้นหลังที่รกออก เปลี่ยนเงาแข็งเป็นเงานุ่ม จัดระยะให้หายใจได้ ยังคงความน่ารักและโทนสีเดิม",
     "history": [
+      {
+        "version": "4.0",
+        "date": "2026-12-13",
+        "notes": "• รื้อหน้าตา UI ใหม่ทั้งหมด ให้โล่ง สะอาด ดูง่ายขึ้น เอาลายพื้นหลังที่รกออก เปลี่ยนเงาแข็งเป็นเงานุ่ม จัดระยะให้หายใจได้ ยังคงความน่ารักและโทนสีเดิม"
+      },
       {
         "version": "3.4",
         "date": "2026-12-13",
@@ -43,11 +48,16 @@
     ]
   },
   "cestlavie": {
-    "version": "2.4",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-2.4/Cestlavie.exe",
-    "sha256": "c89b37726e5332634bd099feb0d4159773840856e7f748061b55a7aa4a675b12",
-    "notes": "• หน้า Guide แก้ป้าย \"กดแล้วตอบไวขึ้น\" เป็น \"กดแล้วตอบสนองไวขึ้น\"",
+    "version": "3.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-3.0/Cestlavie.exe",
+    "sha256": "d2c40d561c18b84163d1b45735fb7b340cbafd2dc9cb0ae2f02df08f1470b066",
+    "notes": "• รื้อหน้าตา UI ใหม่ทั้งหมด ให้โล่ง สะอาด ดูง่ายขึ้น เอาลายพื้นหลังที่รกออก เปลี่ยนเงาแข็งเป็นเงานุ่ม จัดระยะให้หายใจได้ ยังคงความน่ารักและโทนสีเดิม",
     "history": [
+      {
+        "version": "3.0",
+        "date": "2026-12-13",
+        "notes": "• รื้อหน้าตา UI ใหม่ทั้งหมด ให้โล่ง สะอาด ดูง่ายขึ้น เอาลายพื้นหลังที่รกออก เปลี่ยนเงาแข็งเป็นเงานุ่ม จัดระยะให้หายใจได้ ยังคงความน่ารักและโทนสีเดิม"
+      },
       {
         "version": "2.4",
         "date": "2026-12-13",
