@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "5.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.0/Pulsar.exe",
-    "sha256": "d4f0f69df0e35ec1b30fcc084c49f934203742dac8cdbe3d3ee89883a8217de2",
-    "notes": "• เพิ่มระบบสลับภาษา ไทย/อังกฤษ ปุ่มอยู่มุมขวาบนของหน้า Dashboard ค่าเริ่มต้นเป็นภาษาอังกฤษ สลับได้ทั้งแอป (รวมคำอธิบายทุกค่าและหน้า Guide) ตัวอักษร (font) เหมือนเดิมทั้งสองภาษา โปรแกรมจะจำภาษาที่เลือกไว้",
+    "version": "5.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.1/Pulsar.exe",
+    "sha256": "d1f666c7783cd2e5f2fde70c29979e34fb97d4e91571826d40e6be83501c370a",
+    "notes": "• เกลาคำแปลภาษาไทยให้เป็นธรรมชาติขึ้น (คะแนนเครื่องใช้คำว่า \"เครื่องแฮปปี้\" แทนคำแปลตรงตัว) และปรับข้อความตอนสแกนให้อ่านลื่นขึ้น",
     "history": [
+      {
+        "version": "5.1",
+        "date": "2026-12-13",
+        "notes": "• เกลาคำแปลภาษาไทยให้เป็นธรรมชาติขึ้น (คะแนนเครื่องใช้คำว่า \"เครื่องแฮปปี้\" แทนคำแปลตรงตัว) และปรับข้อความตอนสแกนให้อ่านลื่นขึ้น"
+      },
       {
         "version": "5.0",
         "date": "2026-12-13",
@@ -58,11 +63,16 @@
     ]
   },
   "cestlavie": {
-    "version": "5.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.0/Cestlavie.exe",
-    "sha256": "922330950d973e3b734a4d899033e6227f2d77e458351d56baa80662cdc686d8",
-    "notes": "• เพิ่มระบบสลับภาษา ไทย/อังกฤษ ปุ่มอยู่มุมขวาบนของหน้า Dashboard ค่าเริ่มต้นเป็นภาษาอังกฤษ สลับได้ทั้งแอป (รวมคำอธิบายทุกค่าและหน้า Guide) ตัวอักษร (font) เหมือนเดิมทั้งสองภาษา โปรแกรมจะจำภาษาที่เลือกไว้",
+    "version": "5.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.1/Cestlavie.exe",
+    "sha256": "48227cb0cff88015723f4d89fb26d30b2fc2cd10f4bf34fae65304765be457b5",
+    "notes": "• เกลาคำแปลภาษาไทยให้เป็นธรรมชาติขึ้น (คะแนนเครื่องใช้คำว่า \"เครื่องแฮปปี้\" แทนคำแปลตรงตัว) และปรับข้อความตอนสแกนให้อ่านลื่นขึ้น",
     "history": [
+      {
+        "version": "5.1",
+        "date": "2026-12-13",
+        "notes": "• เกลาคำแปลภาษาไทยให้เป็นธรรมชาติขึ้น (คะแนนเครื่องใช้คำว่า \"เครื่องแฮปปี้\" แทนคำแปลตรงตัว) และปรับข้อความตอนสแกนให้อ่านลื่นขึ้น"
+      },
       {
         "version": "5.0",
         "date": "2026-12-13",
