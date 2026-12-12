@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "4.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-4.1/Pulsar.exe",
-    "sha256": "e1e4b19157085d356e85c0585d0b4712ba4ac55c0b58b15a991524940e943428",
-    "notes": "• หน้า Guide แก้คำให้เข้าใจง่ายขึ้น เปลี่ยนคำว่า \"การ์ด\" ที่หมายถึงค่า เป็นคำว่า \"ค่า\" และเกลาข้อความให้เป็นภาษาพูดมากขึ้น",
+    "version": "5.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.0/Pulsar.exe",
+    "sha256": "d4f0f69df0e35ec1b30fcc084c49f934203742dac8cdbe3d3ee89883a8217de2",
+    "notes": "• เพิ่มระบบสลับภาษา ไทย/อังกฤษ ปุ่มอยู่มุมขวาบนของหน้า Dashboard ค่าเริ่มต้นเป็นภาษาอังกฤษ สลับได้ทั้งแอป (รวมคำอธิบายทุกค่าและหน้า Guide) ตัวอักษร (font) เหมือนเดิมทั้งสองภาษา โปรแกรมจะจำภาษาที่เลือกไว้",
     "history": [
+      {
+        "version": "5.0",
+        "date": "2026-12-13",
+        "notes": "• เพิ่มระบบสลับภาษา ไทย/อังกฤษ ปุ่มอยู่มุมขวาบนของหน้า Dashboard ค่าเริ่มต้นเป็นภาษาอังกฤษ สลับได้ทั้งแอป (รวมคำอธิบายทุกค่าและหน้า Guide) ตัวอักษร (font) เหมือนเดิมทั้งสองภาษา โปรแกรมจะจำภาษาที่เลือกไว้"
+      },
       {
         "version": "4.1",
         "date": "2026-12-13",
@@ -53,11 +58,16 @@
     ]
   },
   "cestlavie": {
-    "version": "3.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-3.1/Cestlavie.exe",
-    "sha256": "41f322b3f18f93fec9912ae618f1d3c5b055f4563fc99ca6f7e19ce3025ac396",
-    "notes": "• หน้า Guide แก้คำให้เข้าใจง่ายขึ้น เปลี่ยนคำว่า \"การ์ด\" ที่หมายถึงค่า เป็นคำว่า \"ค่า\" และเกลาข้อความให้เป็นภาษาพูดมากขึ้น",
+    "version": "5.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.0/Cestlavie.exe",
+    "sha256": "922330950d973e3b734a4d899033e6227f2d77e458351d56baa80662cdc686d8",
+    "notes": "• เพิ่มระบบสลับภาษา ไทย/อังกฤษ ปุ่มอยู่มุมขวาบนของหน้า Dashboard ค่าเริ่มต้นเป็นภาษาอังกฤษ สลับได้ทั้งแอป (รวมคำอธิบายทุกค่าและหน้า Guide) ตัวอักษร (font) เหมือนเดิมทั้งสองภาษา โปรแกรมจะจำภาษาที่เลือกไว้",
     "history": [
+      {
+        "version": "5.0",
+        "date": "2026-12-13",
+        "notes": "• เพิ่มระบบสลับภาษา ไทย/อังกฤษ ปุ่มอยู่มุมขวาบนของหน้า Dashboard ค่าเริ่มต้นเป็นภาษาอังกฤษ สลับได้ทั้งแอป (รวมคำอธิบายทุกค่าและหน้า Guide) ตัวอักษร (font) เหมือนเดิมทั้งสองภาษา โปรแกรมจะจำภาษาที่เลือกไว้"
+      },
       {
         "version": "3.1",
         "date": "2026-12-13",
