@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "3.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-3.2/Pulsar.exe",
-    "sha256": "0ae68b9df2f21065534fbea5e29a271b615127abe688f5702703a199ede675a5",
-    "notes": "• หน้า Guide เพิ่มกล่อง \"ค่าขาวทั้งหมด ไม่ใช่โปรแกรมโกง\" อธิบายว่าโปรแกรมปรับแค่การตั้งค่า Windows ไม่แตะตัวเกม และไม่มีมาโคร",
+    "version": "3.3",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-3.3/Pulsar.exe",
+    "sha256": "c606dc567aac6399be654d3cde5e26ca61d2a61b48ab773ff2d3f1688cbe23a3",
+    "notes": "• หน้า Guide เอาบรรทัด \"ไม่มีมาโคร\" ออกจากกล่องค่าขาว",
     "history": [
+      {
+        "version": "3.3",
+        "date": "2026-12-13",
+        "notes": "• หน้า Guide เอาบรรทัด \"ไม่มีมาโคร\" ออกจากกล่องค่าขาว"
+      },
       {
         "version": "3.2",
         "date": "2026-12-13",
@@ -33,11 +38,16 @@
     ]
   },
   "cestlavie": {
-    "version": "2.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-2.2/Cestlavie.exe",
-    "sha256": "48ea2893fefb856d722ff69642d086b5c852ec8e8edc1195037eb3540f96ed1f",
-    "notes": "• หน้า Guide เพิ่มกล่อง \"ค่าขาวทั้งหมด ไม่ใช่โปรแกรมโกง\" อธิบายว่าโปรแกรมปรับแค่การตั้งค่า Windows ไม่แตะตัวเกม และไม่มีมาโคร",
+    "version": "2.3",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-2.3/Cestlavie.exe",
+    "sha256": "4f1842627eb68cb44a80b675d1242f32cbb71ef0cd85d192fae975b742c63a95",
+    "notes": "• หน้า Guide เอาบรรทัด \"ไม่มีมาโคร\" ออกจากกล่องค่าขาว",
     "history": [
+      {
+        "version": "2.3",
+        "date": "2026-12-13",
+        "notes": "• หน้า Guide เอาบรรทัด \"ไม่มีมาโคร\" ออกจากกล่องค่าขาว"
+      },
       {
         "version": "2.2",
         "date": "2026-12-13",
