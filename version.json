@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "7.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-7.2/Pulsar.exe",
-    "sha256": "3b6b1ab57a90d07e7f8ac166dabb44fa20989d925ef99fc64d527bf4d91fc8e0",
-    "notes": "• เอา CPU Idle Disable ออก (ทำให้ FPS ตกในหลายเครื่อง ขัดกับเป้าหมายเพิ่ม FPS)",
+    "version": "8.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-8.0/Pulsar.exe",
+    "sha256": "c703222d759bc69fc6f99c5fd43850b84b66bf1407b262209ff28cce4b7e50b1",
+    "notes": "• เพิ่ม Disable VBS/Memory Integrity + Disable Memory Compression (เพิ่ม FPS) • เพิ่ม Receive Segment Coalescing Off + Delivery Optimization Off (ping นิ่ง) • เพิ่มปุ่ม Network Repair ใน Toolkit",
     "history": [
+      {
+        "version": "8.0",
+        "date": "2026-12-13",
+        "notes": "• เพิ่ม Disable VBS/Memory Integrity + Disable Memory Compression (เพิ่ม FPS) • เพิ่ม Receive Segment Coalescing Off + Delivery Optimization Off (ping นิ่ง) • เพิ่มปุ่ม Network Repair ใน Toolkit"
+      },
       {
         "version": "7.2",
         "date": "2026-12-13",
@@ -133,11 +138,16 @@
     ]
   },
   "cestlavie": {
-    "version": "7.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-7.2/bbyn.exe",
-    "sha256": "b10aeccf2c93da90a2c1f9a5fb57e0aee3ecffdbcffed58ce1a429606fdb2abd",
-    "notes": "• เอา CPU Idle Disable ออก (ทำให้ FPS ตกในหลายเครื่อง ขัดกับเป้าหมายเพิ่ม FPS)",
+    "version": "8.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-8.0/bbyn.exe",
+    "sha256": "e7acb222e6d7ff997395f0f068d6cfe4829364f6b6e5bd348b4d77e030bf2e0d",
+    "notes": "• เพิ่ม Disable VBS/Memory Integrity + Disable Memory Compression (เพิ่ม FPS) • เพิ่ม Receive Segment Coalescing Off + Delivery Optimization Off (ping นิ่ง) • เพิ่มปุ่ม Network Repair ใน Toolkit",
     "history": [
+      {
+        "version": "8.0",
+        "date": "2026-12-13",
+        "notes": "• เพิ่ม Disable VBS/Memory Integrity + Disable Memory Compression (เพิ่ม FPS) • เพิ่ม Receive Segment Coalescing Off + Delivery Optimization Off (ping นิ่ง) • เพิ่มปุ่ม Network Repair ใน Toolkit"
+      },
       {
         "version": "7.2",
         "date": "2026-12-13",
