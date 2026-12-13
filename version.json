@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "6.3",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-6.3/Pulsar.exe",
-    "sha256": "f4b2fbcd9bbfeafba6d6179451b1d18681f801b01874c300767a3dc371a3b805",
-    "notes": "• ปรับเวอร์ชันให้ตรงกับ bbyn",
+    "version": "7.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-7.1/Pulsar.exe",
+    "sha256": "9826cc8a1cb8f992ad996f3aafa709044582f6d9333bddd8910215b5893fbfa4",
+    "notes": "• เอา Network Adapter Tweaker ออกจากโปรแกรม (จะแยกเป็นไฟล์ต่างหาก)",
     "history": [
+      {
+        "version": "7.1",
+        "date": "2026-12-13",
+        "notes": "• เอา Network Adapter Tweaker ออกจากโปรแกรม (จะแยกเป็นไฟล์ต่างหาก)"
+      },
       {
         "version": "6.3",
         "date": "2026-12-13",
@@ -123,11 +128,16 @@
     ]
   },
   "cestlavie": {
-    "version": "6.3",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-6.3/bbyn.exe",
-    "sha256": "d7663d013bc3eca03f4446a15bd61872e8823c536719d6b547e0fb66dc8d8dd5",
-    "notes": "• แก้บั๊ก bbyn เปิดไม่ได้ (side-by-side configuration error) ใน v6.1–6.2 — คืนค่า Common-Controls เป็น 6.0.0.0",
+    "version": "7.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-7.1/bbyn.exe",
+    "sha256": "40e43a9d94bcf21e844e80b43a7af7dd7e68ee99f223fe4409bdbe575b138a85",
+    "notes": "• เอา Network Adapter Tweaker ออกจากโปรแกรม (จะแยกเป็นไฟล์ต่างหาก)",
     "history": [
+      {
+        "version": "7.1",
+        "date": "2026-12-13",
+        "notes": "• เอา Network Adapter Tweaker ออกจากโปรแกรม (จะแยกเป็นไฟล์ต่างหาก)"
+      },
       {
         "version": "6.3",
         "date": "2026-12-13",
