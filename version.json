@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "6.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-6.1/Pulsar.exe",
-    "sha256": "4f04818f7c4c5abdc1b8088121113def940670139aafcee4be97f69960c35c50",
-    "notes": "• แก้บั๊ก CPU Idle Disable กดแล้วไม่ยอมเป็น ON บน Windows ภาษาไทย (เปลี่ยนไปอ่านสถานะจาก registry ตรงๆ ไม่ขึ้นกับภาษา)",
+    "version": "6.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-6.2/Pulsar.exe",
+    "sha256": "54ff14a039ab181d6f5c4e3478fea020ca509a58d131d904b7101f525d784bd9",
+    "notes": "• เปลี่ยนไอคอนโปรแกรมเป็นดาวไล่สีแบบใหม่",
     "history": [
+      {
+        "version": "6.2",
+        "date": "2026-12-13",
+        "notes": "• เปลี่ยนไอคอนโปรแกรมเป็นดาวไล่สีแบบใหม่"
+      },
       {
         "version": "6.1",
         "date": "2026-12-13",
@@ -113,11 +118,16 @@
     ]
   },
   "cestlavie": {
-    "version": "6.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-6.1/bbyn.exe",
-    "sha256": "8a7097d545e01efeae7103ff07e11e3eea7fd55da7decd7f9e021b2eaddd0899",
-    "notes": "• แก้บั๊ก CPU Idle Disable กดแล้วไม่ยอมเป็น ON บน Windows ภาษาไทย (เปลี่ยนไปอ่านสถานะจาก registry ตรงๆ ไม่ขึ้นกับภาษา)",
+    "version": "6.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-6.2/bbyn.exe",
+    "sha256": "ef9452b389a0ce6f754032e085e8ddb3c1eb690b147277662da2b9b4d728f830",
+    "notes": "• ปรับเวอร์ชันให้ตรงกับ Pulsar",
     "history": [
+      {
+        "version": "6.2",
+        "date": "2026-12-13",
+        "notes": "• ปรับเวอร์ชันให้ตรงกับ Pulsar"
+      },
       {
         "version": "6.1",
         "date": "2026-12-13",
