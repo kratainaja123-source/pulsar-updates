@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "5.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.2/Pulsar.exe",
-    "sha256": "f9125eb2fb61d63f8714120c9b45601321884e353e4915fe5ed8ac947e7f0f68",
-    "notes": "• เปลี่ยนคำคะแนนเครื่องจาก \"แฮปปี้\" เป็น \"จูนแล้ว\" (Tuned) ให้เป็นคำปกติ ทั้งภาษาไทยและอังกฤษ",
+    "version": "5.3",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.3/Pulsar.exe",
+    "sha256": "f9bcb395dc70b09ff038f19951768525ba0331a5956a9a48f576c2e205a6d2ea",
+    "notes": "• เอาปุ่มสลับภาษาออก กลับไปเป็นแบบเดิม: หัวข้อ/เมนู/ปุ่มเป็นภาษาอังกฤษ ส่วนคำอธิบายเป็นภาษาไทย (คะแนนเครื่องใช้คำว่า tuned)",
     "history": [
+      {
+        "version": "5.3",
+        "date": "2026-12-13",
+        "notes": "• เอาปุ่มสลับภาษาออก กลับไปเป็นแบบเดิม: หัวข้อ/เมนู/ปุ่มเป็นภาษาอังกฤษ ส่วนคำอธิบายเป็นภาษาไทย (คะแนนเครื่องใช้คำว่า tuned)"
+      },
       {
         "version": "5.2",
         "date": "2026-12-13",
@@ -68,11 +73,16 @@
     ]
   },
   "cestlavie": {
-    "version": "5.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.2/Cestlavie.exe",
-    "sha256": "c4c674a4dd7838591082ddcea3516fb072fd624232a4b3333271f96cd65e6c8a",
-    "notes": "• เปลี่ยนคำคะแนนเครื่องจาก \"แฮปปี้\" เป็น \"จูนแล้ว\" (Tuned) ให้เป็นคำปกติ ทั้งภาษาไทยและอังกฤษ",
+    "version": "5.3",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.3/Cestlavie.exe",
+    "sha256": "fff1d0fb6f62cdc67638fb05f51f114181a1e3dc07a3135c3c2dd22fe0e3a91e",
+    "notes": "• เอาปุ่มสลับภาษาออก กลับไปเป็นแบบเดิม: หัวข้อ/เมนู/ปุ่มเป็นภาษาอังกฤษ ส่วนคำอธิบายเป็นภาษาไทย (คะแนนเครื่องใช้คำว่า tuned)",
     "history": [
+      {
+        "version": "5.3",
+        "date": "2026-12-13",
+        "notes": "• เอาปุ่มสลับภาษาออก กลับไปเป็นแบบเดิม: หัวข้อ/เมนู/ปุ่มเป็นภาษาอังกฤษ ส่วนคำอธิบายเป็นภาษาไทย (คะแนนเครื่องใช้คำว่า tuned)"
+      },
       {
         "version": "5.2",
         "date": "2026-12-13",
