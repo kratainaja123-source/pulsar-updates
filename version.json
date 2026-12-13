@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "5.7",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.7/Pulsar.exe",
-    "sha256": "443ce4fbcd3de433d1a03f57d867141df2a93ea5ada31bf30703b55fe702c43e",
-    "notes": "• ปรับเวอร์ชันให้ตรงกับ cestlavie",
+    "version": "5.8",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.8/Pulsar.exe",
+    "sha256": "6b2ed3a7737c54f495c0976b51578558f896f0874583e76bc9d23a834494a8aa",
+    "notes": "• ปรับเวอร์ชันให้ตรงกับ bbyn",
     "history": [
+      {
+        "version": "5.8",
+        "date": "2026-12-13",
+        "notes": "• ปรับเวอร์ชันให้ตรงกับ bbyn"
+      },
       {
         "version": "5.7",
         "date": "2026-12-13",
@@ -93,11 +98,16 @@
     ]
   },
   "cestlavie": {
-    "version": "5.7",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.7/Cestlavie.exe",
-    "sha256": "c70a8c323f05d01444765b672b16286450bce7dd6161ca8a071e216b7f01adc5",
-    "notes": "• เอาแถบไฮไลต์หลังข้อความ '…% TUNED' ในหน้าแรกออก",
+    "version": "5.8",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.8/bbyn.exe",
+    "sha256": "efc1acd1651e4c54370b5ee5a39ca2735697dc6297258049b1efa09193701162",
+    "notes": "• เปลี่ยนชื่อโปรแกรมจาก cestlavie เป็น bbyn (เครื่องเก่าอัปเดตต่อได้เลย)",
     "history": [
+      {
+        "version": "5.8",
+        "date": "2026-12-13",
+        "notes": "• เปลี่ยนชื่อโปรแกรมจาก cestlavie เป็น bbyn (เครื่องเก่าอัปเดตต่อได้เลย)"
+      },
       {
         "version": "5.7",
         "date": "2026-12-13",
