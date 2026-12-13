@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "6.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-6.2/Pulsar.exe",
-    "sha256": "54ff14a039ab181d6f5c4e3478fea020ca509a58d131d904b7101f525d784bd9",
-    "notes": "• เปลี่ยนไอคอนโปรแกรมเป็นดาวไล่สีแบบใหม่",
+    "version": "6.3",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-6.3/Pulsar.exe",
+    "sha256": "f4b2fbcd9bbfeafba6d6179451b1d18681f801b01874c300767a3dc371a3b805",
+    "notes": "• ปรับเวอร์ชันให้ตรงกับ bbyn",
     "history": [
+      {
+        "version": "6.3",
+        "date": "2026-12-13",
+        "notes": "• ปรับเวอร์ชันให้ตรงกับ bbyn"
+      },
       {
         "version": "6.2",
         "date": "2026-12-13",
@@ -118,11 +123,16 @@
     ]
   },
   "cestlavie": {
-    "version": "6.2",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-6.2/bbyn.exe",
-    "sha256": "ef9452b389a0ce6f754032e085e8ddb3c1eb690b147277662da2b9b4d728f830",
-    "notes": "• ปรับเวอร์ชันให้ตรงกับ Pulsar",
+    "version": "6.3",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-6.3/bbyn.exe",
+    "sha256": "d7663d013bc3eca03f4446a15bd61872e8823c536719d6b547e0fb66dc8d8dd5",
+    "notes": "• แก้บั๊ก bbyn เปิดไม่ได้ (side-by-side configuration error) ใน v6.1–6.2 — คืนค่า Common-Controls เป็น 6.0.0.0",
     "history": [
+      {
+        "version": "6.3",
+        "date": "2026-12-13",
+        "notes": "• แก้บั๊ก bbyn เปิดไม่ได้ (side-by-side configuration error) ใน v6.1–6.2 — คืนค่า Common-Controls เป็น 6.0.0.0"
+      },
       {
         "version": "6.2",
         "date": "2026-12-13",
