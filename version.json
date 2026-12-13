@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "5.6",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.6/Pulsar.exe",
-    "sha256": "440a74076dd13f6c36c95ff2a3fbedd29d73e22a40c2210b7183c53fc6557dc6",
-    "notes": "• เลขในวงแหวนใช้ฟอนต์ Bubblegum ให้เข้ากับ 'TUNED' และจัดให้อยู่กลางสมมาตร",
+    "version": "5.7",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.7/Pulsar.exe",
+    "sha256": "443ce4fbcd3de433d1a03f57d867141df2a93ea5ada31bf30703b55fe702c43e",
+    "notes": "• ปรับเวอร์ชันให้ตรงกับ cestlavie",
     "history": [
+      {
+        "version": "5.7",
+        "date": "2026-12-13",
+        "notes": "• ปรับเวอร์ชันให้ตรงกับ cestlavie"
+      },
       {
         "version": "5.6",
         "date": "2026-12-13",
@@ -88,11 +93,16 @@
     ]
   },
   "cestlavie": {
-    "version": "5.6",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.6/Cestlavie.exe",
-    "sha256": "743716a712858a794252433dde9ab64c3c0c09d2bdc1a687507090a9652ba613",
-    "notes": "• เลขในวงแหวนใช้ฟอนต์ Bubblegum ให้เข้ากับ 'TUNED' และจัดให้อยู่กลางสมมาตร",
+    "version": "5.7",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.7/Cestlavie.exe",
+    "sha256": "c70a8c323f05d01444765b672b16286450bce7dd6161ca8a071e216b7f01adc5",
+    "notes": "• เอาแถบไฮไลต์หลังข้อความ '…% TUNED' ในหน้าแรกออก",
     "history": [
+      {
+        "version": "5.7",
+        "date": "2026-12-13",
+        "notes": "• เอาแถบไฮไลต์หลังข้อความ '…% TUNED' ในหน้าแรกออก"
+      },
       {
         "version": "5.6",
         "date": "2026-12-13",
