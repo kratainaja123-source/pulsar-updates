@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "7.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-7.1/Pulsar.exe",
-    "sha256": "9826cc8a1cb8f992ad996f3aafa709044582f6d9333bddd8910215b5893fbfa4",
-    "notes": "• เอา Network Adapter Tweaker ออกจากโปรแกรม (จะแยกเป็นไฟล์ต่างหาก)",
+    "version": "7.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-7.2/Pulsar.exe",
+    "sha256": "3b6b1ab57a90d07e7f8ac166dabb44fa20989d925ef99fc64d527bf4d91fc8e0",
+    "notes": "• เอา CPU Idle Disable ออก (ทำให้ FPS ตกในหลายเครื่อง ขัดกับเป้าหมายเพิ่ม FPS)",
     "history": [
+      {
+        "version": "7.2",
+        "date": "2026-12-13",
+        "notes": "• เอา CPU Idle Disable ออก (ทำให้ FPS ตกในหลายเครื่อง ขัดกับเป้าหมายเพิ่ม FPS)"
+      },
       {
         "version": "7.1",
         "date": "2026-12-13",
@@ -128,11 +133,16 @@
     ]
   },
   "cestlavie": {
-    "version": "7.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-7.1/bbyn.exe",
-    "sha256": "40e43a9d94bcf21e844e80b43a7af7dd7e68ee99f223fe4409bdbe575b138a85",
-    "notes": "• เอา Network Adapter Tweaker ออกจากโปรแกรม (จะแยกเป็นไฟล์ต่างหาก)",
+    "version": "7.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-7.2/bbyn.exe",
+    "sha256": "b10aeccf2c93da90a2c1f9a5fb57e0aee3ecffdbcffed58ce1a429606fdb2abd",
+    "notes": "• เอา CPU Idle Disable ออก (ทำให้ FPS ตกในหลายเครื่อง ขัดกับเป้าหมายเพิ่ม FPS)",
     "history": [
+      {
+        "version": "7.2",
+        "date": "2026-12-13",
+        "notes": "• เอา CPU Idle Disable ออก (ทำให้ FPS ตกในหลายเครื่อง ขัดกับเป้าหมายเพิ่ม FPS)"
+      },
       {
         "version": "7.1",
         "date": "2026-12-13",
