@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "5.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.1/Pulsar.exe",
-    "sha256": "d1f666c7783cd2e5f2fde70c29979e34fb97d4e91571826d40e6be83501c370a",
-    "notes": "• เกลาคำแปลภาษาไทยให้เป็นธรรมชาติขึ้น (คะแนนเครื่องใช้คำว่า \"เครื่องแฮปปี้\" แทนคำแปลตรงตัว) และปรับข้อความตอนสแกนให้อ่านลื่นขึ้น",
+    "version": "5.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.2/Pulsar.exe",
+    "sha256": "f9125eb2fb61d63f8714120c9b45601321884e353e4915fe5ed8ac947e7f0f68",
+    "notes": "• เปลี่ยนคำคะแนนเครื่องจาก \"แฮปปี้\" เป็น \"จูนแล้ว\" (Tuned) ให้เป็นคำปกติ ทั้งภาษาไทยและอังกฤษ",
     "history": [
+      {
+        "version": "5.2",
+        "date": "2026-12-13",
+        "notes": "• เปลี่ยนคำคะแนนเครื่องจาก \"แฮปปี้\" เป็น \"จูนแล้ว\" (Tuned) ให้เป็นคำปกติ ทั้งภาษาไทยและอังกฤษ"
+      },
       {
         "version": "5.1",
         "date": "2026-12-13",
@@ -63,11 +68,16 @@
     ]
   },
   "cestlavie": {
-    "version": "5.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.1/Cestlavie.exe",
-    "sha256": "48227cb0cff88015723f4d89fb26d30b2fc2cd10f4bf34fae65304765be457b5",
-    "notes": "• เกลาคำแปลภาษาไทยให้เป็นธรรมชาติขึ้น (คะแนนเครื่องใช้คำว่า \"เครื่องแฮปปี้\" แทนคำแปลตรงตัว) และปรับข้อความตอนสแกนให้อ่านลื่นขึ้น",
+    "version": "5.2",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.2/Cestlavie.exe",
+    "sha256": "c4c674a4dd7838591082ddcea3516fb072fd624232a4b3333271f96cd65e6c8a",
+    "notes": "• เปลี่ยนคำคะแนนเครื่องจาก \"แฮปปี้\" เป็น \"จูนแล้ว\" (Tuned) ให้เป็นคำปกติ ทั้งภาษาไทยและอังกฤษ",
     "history": [
+      {
+        "version": "5.2",
+        "date": "2026-12-13",
+        "notes": "• เปลี่ยนคำคะแนนเครื่องจาก \"แฮปปี้\" เป็น \"จูนแล้ว\" (Tuned) ให้เป็นคำปกติ ทั้งภาษาไทยและอังกฤษ"
+      },
       {
         "version": "5.1",
         "date": "2026-12-13",
