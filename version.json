@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "5.4",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.4/Pulsar.exe",
-    "sha256": "6ba44bec29726739d16f0c2bd5d70763d1626bf1137c5a282e8354cf119ff727",
-    "notes": "• เพิ่มระบบล็อกอิน + คีย์ (1 คีย์ = 1 เครื่อง) ต้องมีคีย์และเข้าสู่ระบบก่อนถึงใช้งานได้ • เปลี่ยนฟอนต์หัวข้อภาษาอังกฤษเป็น Bubblegum",
+    "version": "5.5",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-5.5/Pulsar.exe",
+    "sha256": "754ca2b8567fae3fe062c5a598daf4ffdca707fb6fb4e3ba89adde2abbf74b6c",
+    "notes": "• เปลี่ยนป้ายแท็บ 'สมัคร (มีคีย์)' เป็น 'สมัคร'",
     "history": [
+      {
+        "version": "5.5",
+        "date": "2026-12-13",
+        "notes": "• เปลี่ยนป้ายแท็บ 'สมัคร (มีคีย์)' เป็น 'สมัคร'"
+      },
       {
         "version": "5.4",
         "date": "2026-12-13",
@@ -78,11 +83,16 @@
     ]
   },
   "cestlavie": {
-    "version": "5.4",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.4/Cestlavie.exe",
-    "sha256": "41636b71821b4439d9a329fbe1848f6fc7351d77f82ce0bd686eb3371ea78458",
-    "notes": "• เปลี่ยนฟอนต์หัวข้อภาษาอังกฤษเป็น Bubblegum",
+    "version": "5.5",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-5.5/Cestlavie.exe",
+    "sha256": "052d7c247ab1a5d850bd3d429b4aa120afea42f5b5ae06739b87a1f0ac601706",
+    "notes": "• ปรับเวอร์ชันให้ตรงกับ Pulsar",
     "history": [
+      {
+        "version": "5.5",
+        "date": "2026-12-13",
+        "notes": "• ปรับเวอร์ชันให้ตรงกับ Pulsar"
+      },
       {
         "version": "5.4",
         "date": "2026-12-13",
