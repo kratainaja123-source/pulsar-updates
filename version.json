@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "6.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-6.0/Pulsar.exe",
-    "sha256": "6734f2ccf3a49caaaa181414b5ff7156ac4ea4c55145e09bf04d0e77a0f49bf3",
-    "notes": "• เพิ่ม 2 ค่าใหม่ในหมวด Extreme: CPU Idle Disable (ไม่ให้คอร์ CPU หลับ รีตัว/กดยาตอบไวขึ้น) และ NIC MSI Interrupt Mode (ให้เครือข่ายเรียก CPU ไวขึ้น) • เก็บคำ 'เครือข่าย' ในหน้าอธิบาย NIC ให้ตรงกัน",
+    "version": "6.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-6.1/Pulsar.exe",
+    "sha256": "4f04818f7c4c5abdc1b8088121113def940670139aafcee4be97f69960c35c50",
+    "notes": "• แก้บั๊ก CPU Idle Disable กดแล้วไม่ยอมเป็น ON บน Windows ภาษาไทย (เปลี่ยนไปอ่านสถานะจาก registry ตรงๆ ไม่ขึ้นกับภาษา)",
     "history": [
+      {
+        "version": "6.1",
+        "date": "2026-12-13",
+        "notes": "• แก้บั๊ก CPU Idle Disable กดแล้วไม่ยอมเป็น ON บน Windows ภาษาไทย (เปลี่ยนไปอ่านสถานะจาก registry ตรงๆ ไม่ขึ้นกับภาษา)"
+      },
       {
         "version": "6.0",
         "date": "2026-12-13",
@@ -108,11 +113,16 @@
     ]
   },
   "cestlavie": {
-    "version": "6.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-6.0/bbyn.exe",
-    "sha256": "3e2fd9485ddbee8ad663bc3185e06fd3c6f4a0a51229b937655a84161b1a3a12",
-    "notes": "• เพิ่ม 2 ค่าใหม่ในหมวด Extreme: CPU Idle Disable (ไม่ให้คอร์ CPU หลับ รีตัว/กดยาตอบไวขึ้น) และ NIC MSI Interrupt Mode (ให้เครือข่ายเรียก CPU ไวขึ้น) • เก็บคำ 'เครือข่าย' ในหน้าอธิบาย NIC ให้ตรงกัน",
+    "version": "6.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/cestlavie-6.1/bbyn.exe",
+    "sha256": "8a7097d545e01efeae7103ff07e11e3eea7fd55da7decd7f9e021b2eaddd0899",
+    "notes": "• แก้บั๊ก CPU Idle Disable กดแล้วไม่ยอมเป็น ON บน Windows ภาษาไทย (เปลี่ยนไปอ่านสถานะจาก registry ตรงๆ ไม่ขึ้นกับภาษา)",
     "history": [
+      {
+        "version": "6.1",
+        "date": "2026-12-13",
+        "notes": "• แก้บั๊ก CPU Idle Disable กดแล้วไม่ยอมเป็น ON บน Windows ภาษาไทย (เปลี่ยนไปอ่านสถานะจาก registry ตรงๆ ไม่ขึ้นกับภาษา)"
+      },
       {
         "version": "6.0",
         "date": "2026-12-13",
