@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "8.1.0.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-8.1.0.1/Pulsar.exe",
-    "sha256": "3049c56baed26cbec0c42527dd747e6e18d396591577a00736947e582a6d81b9",
-    "notes": "สำคัญ • รุ่นนี้ใช้ข้อมูลสำรองชุดใหม่ ถ้าต้องการคืนค่าที่ปรับไว้ด้วยรุ่นเดิม ให้กด Later แล้วใช้ Restore All ในรุ่นเดิมก่อนอัปเดต\n• Pulsar Rebuild เขียนระบบปรับแต่งใหม่ 32 โมดูล รายการที่ใช้ได้ขึ้นอยู่กับเครื่อง\n• หากเลือกสร้างจุดคืนค่าก่อน BOOST ALL แล้วสร้างไม่สำเร็จ โปรแกรมจะหยุดก่อนปรับค่า",
+    "version": "8.2.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-8.2.0/Pulsar.exe",
+    "sha256": "47d72806ea162c8b2ee432429b1e2ba2fb3c0327a3ae40cc9ad0cb78337fa3c9",
+    "notes": "• Quick Boost เลือกค่าตามเครื่อง พร้อมปุ่มคืนค่าเฉพาะที่ปรับ ไม่แก้ภาพในเกม\n• Game Lab วัด FPS และ 1% Low เลือกเกมเพื่อปรับลำดับ CPU ชั่วคราวได้\n• หากเปิด FiveM QoS ไว้ จะซิงก์กฎสำหรับ Build ใหม่โดยอัตโนมัติ\n• ใช้สำเนาของ 8.1.0.1 ต่อได้ สำหรับ 8.1.0 หรือต่ำกว่า หากต้องการคืนค่าเดิมให้กด Later แล้วใช้ Restore All ในรุ่นเดิมก่อนอัปเดต",
     "history": [
+      {
+        "version": "8.2.0",
+        "date": "2026-12-22",
+        "notes": "• Quick Boost เลือกค่าตามเครื่อง พร้อมปุ่มคืนค่าเฉพาะที่ปรับ ไม่แก้ภาพในเกม\n• Game Lab วัด FPS และ 1% Low เลือกเกมเพื่อปรับลำดับ CPU ชั่วคราวได้\n• หากเปิด FiveM QoS ไว้ จะซิงก์กฎสำหรับ Build ใหม่โดยอัตโนมัติ\n• ใช้สำเนาของ 8.1.0.1 ต่อได้ สำหรับ 8.1.0 หรือต่ำกว่า หากต้องการคืนค่าเดิมให้กด Later แล้วใช้ Restore All ในรุ่นเดิมก่อนอัปเดต"
+      },
       {
         "version": "8.1.0.1",
         "date": "2026-12-22",
