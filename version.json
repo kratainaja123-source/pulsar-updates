@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "8.1.0",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-8.1.0/Pulsar.exe",
-    "sha256": "f20478194bdbf159700915f2933b1c58fe7a5936754eeceedd57400f7a8eb8dc",
-    "notes": "ถอดระบบ login ออก — เปิดใช้ได้เลยไม่ต้องใส่คีย์ (ตัวทดลอง)",
+    "version": "8.1.0.1",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-8.1.0.1/Pulsar.exe",
+    "sha256": "3049c56baed26cbec0c42527dd747e6e18d396591577a00736947e582a6d81b9",
+    "notes": "สำคัญ • รุ่นนี้ใช้ข้อมูลสำรองชุดใหม่ ถ้าต้องการคืนค่าที่ปรับไว้ด้วยรุ่นเดิม ให้กด Later แล้วใช้ Restore All ในรุ่นเดิมก่อนอัปเดต\n• Pulsar Rebuild เขียนระบบปรับแต่งใหม่ 32 โมดูล รายการที่ใช้ได้ขึ้นอยู่กับเครื่อง\n• หากเลือกสร้างจุดคืนค่าก่อน BOOST ALL แล้วสร้างไม่สำเร็จ โปรแกรมจะหยุดก่อนปรับค่า",
     "history": [
+      {
+        "version": "8.1.0.1",
+        "date": "2026-12-22",
+        "notes": "สำคัญ • รุ่นนี้ใช้ข้อมูลสำรองชุดใหม่ ถ้าต้องการคืนค่าที่ปรับไว้ด้วยรุ่นเดิม ให้กด Later แล้วใช้ Restore All ในรุ่นเดิมก่อนอัปเดต\n• Pulsar Rebuild เขียนระบบปรับแต่งใหม่ 32 โมดูล รายการที่ใช้ได้ขึ้นอยู่กับเครื่อง\n• หากเลือกสร้างจุดคืนค่าก่อน BOOST ALL แล้วสร้างไม่สำเร็จ โปรแกรมจะหยุดก่อนปรับค่า"
+      },
       {
         "version": "8.1.0",
         "date": "2026-12-14",
