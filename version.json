@@ -1,10 +1,15 @@
 {
   "pulsar": {
-    "version": "8.2.0.1",
-    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-8.2.0.1/Pulsar.exe",
-    "sha256": "e09bf6c8e8e54db8d64b4cba401b0230f047421ef85e32ab015c93f685719dd1",
-    "notes": "• ตรวจสถานะ 32 โมดูลจาก Windows แยกค่าที่ตรงอยู่แล้วออกจากสำเนาคืนค่า\n• ย้ายสำเนาของ 8.1.0.1, 8.2.0 และ Trial ที่ตรวจสอบได้ในบัญชีเดียวกัน\n• อ่านประวัติ backup.json ของ Pulsar และ FrostTune ที่จับคู่ได้ ไฟล์เก่าที่ใช้ร่วมกันจะไม่มีสิทธิ์เขียนทับค่าระบบ\n• หากต้องการคืนค่าจาก 8.1.0 หรือต่ำกว่าและไม่มีสำเนารายบัญชี ให้ใช้ Restore All ของรุ่นเดิมก่อนอัปเดต",
+    "version": "8.3.0",
+    "url": "https://raw.githubusercontent.com/kratainaja123-source/pulsar-updates/main/releases/pulsar-8.3.0/Pulsar.exe",
+    "sha256": "f3aa35a8e8546cdbdf19b5b4e3c6c914592e16f3f572aa666e8e232b411003de",
+    "notes": "• หน้าตาใหม่โทนดำ–ขาว เมนูด้านซ้าย แยก Quick Boost และ FiveM Network Boost บนหน้าภาพรวม\n• FiveM Network Boost เปิดเองเมื่อต้องการ ใช้ DSCP 32 สำหรับเกม ไม่ตั้งเพดานความเร็ว และคืนค่าแยกได้\n• การปรับ Windows และ LAN มีผลทั้งเครื่อง อาจต้องรีสตาร์ท ปิดเกมก่อนเปิดหรือคืนค่า Network Boost\n• คง Interrupt Moderation ตามค่าเดิมของเครื่อง เลือกปิดได้เองใน Advanced\n• ใช้ข้อมูลสำรองเดิมของ 32 โมดูลต่อได้ หากจะย้อนรุ่น ให้คืนค่า Network Boost ก่อน",
     "history": [
+      {
+        "version": "8.3.0",
+        "date": "2026-12-23",
+        "notes": "• หน้าตาใหม่โทนดำ–ขาว เมนูด้านซ้าย แยก Quick Boost และ FiveM Network Boost บนหน้าภาพรวม\n• FiveM Network Boost เปิดเองเมื่อต้องการ ใช้ DSCP 32 สำหรับเกม ไม่ตั้งเพดานความเร็ว และคืนค่าแยกได้\n• การปรับ Windows และ LAN มีผลทั้งเครื่อง อาจต้องรีสตาร์ท ปิดเกมก่อนเปิดหรือคืนค่า Network Boost\n• คง Interrupt Moderation ตามค่าเดิมของเครื่อง เลือกปิดได้เองใน Advanced\n• ใช้ข้อมูลสำรองเดิมของ 32 โมดูลต่อได้ หากจะย้อนรุ่น ให้คืนค่า Network Boost ก่อน"
+      },
       {
         "version": "8.2.0.1",
         "date": "2026-12-22",
